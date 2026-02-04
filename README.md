@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @CarolMF
 - 👀 I’m interested in games and game development.
-- 🌱 I’m currently learning Python, Data Science and Front End Development.
+- 🌱 I’m currently learning Front End Development (HTML/CSS/JS/React) and Python. I've also dabbled in Data Science for a while, but it's not my focus at the moment.
 
 <!---
 CarolMF/CarolMF is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
